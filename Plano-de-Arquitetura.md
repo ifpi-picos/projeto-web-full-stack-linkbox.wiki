@@ -22,8 +22,8 @@ A principio a aplicação terá quatro páginas(Landing Page, Cadastro, Login e 
 
 **Backend**:
 
- O backend será implementado em Node.js usando o framework Express.js.
+ O backend será implementado em Node.js usando o framework Express.js e TypeORM.
 
 **Banco de Dados**: 
 
- Usaremos Postgresql para armazenar os usuários e MongoDB para armazenas os links e pastas.
+ Usaremos Redis para autenticar os usuários e MongoDB para armazenas os links e pastas.
